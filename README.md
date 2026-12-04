@@ -6,9 +6,9 @@ Code, decision rules, data and result files for the preprint
 > Carlos Manuel Orrego-Franco, Juan Carlos Riaño-Rojas, Fabián Fernando Serrano-Suárez.
 > Universidad Nacional de Colombia, Manizales.
 
-The paper is in [`paper_adecuacion/v6_retorica/main_en.pdf`](paper_adecuacion/v6_retorica/main_en.pdf). A Spanish version is in [`main_es.pdf`](paper_adecuacion/v6_retorica/main_es.pdf).
+The paper is in [`paper_adecuacion/v7_prosa/main_en.pdf`](paper_adecuacion/v7_prosa/main_en.pdf). A Spanish version is in [`main_es.pdf`](paper_adecuacion/v7_prosa/main_es.pdf).
 
-![Layer-by-position relief of the probe direction in five models](paper_adecuacion/v6_retorica/figuras_v5/readme/relieve_cinco_modelos.png)
+![Layer-by-position relief of the probe direction in five models](paper_adecuacion/v7_prosa/figuras_v5/readme/relieve_cinco_modelos.png)
 
 *Exploratory maps, one seed. Height and colour show the out-of-fold AUROC of each layer's probe direction, token by token, on the 450 CriticLeanBench formalizations. The dark line is the Lean code alone.*
 
@@ -41,7 +41,7 @@ No level alone supports the claim that faithfulness is linearly decodable from f
 
 | Path | Contents |
 |---|---|
-| `paper_adecuacion/v6_retorica/` | The current version of the paper: LaTeX sources and PDFs in English and Spanish, and the figures with the scripts that draw them (`figuras_v5/`) |
+| `paper_adecuacion/v7_prosa/` | The current version of the paper: LaTeX sources and PDFs in English and Spanish, and the figures with the scripts that draw them (`figuras_v5/`) |
 | `paper_adecuacion/fuentes/`, `paper_adecuacion/figuras/datos/` | Result files read by the figure scripts |
 | `probes/prerregistro_v2.md`, `probes/prerregistros/` | Level A preregistration and its hashed copy |
 | `probes/*/APROBADO_*`, `probes/*/regla_*.md` | Decision rules of each level with their hashes and approval times, unedited |
@@ -67,7 +67,7 @@ Most working files are in Spanish. The paths `/Users/cmorregof/...` that appear 
 `coteja_en_es.py` checks that the English and Spanish sources carry the same numbers in the same order. From a clean clone, with Python 3 and no extra packages:
 
 ```bash
-cd paper_adecuacion/v6_retorica
+cd paper_adecuacion/v7_prosa
 python3 coteja_en_es.py main_en.tex main_es.tex
 ```
 
