@@ -1,0 +1,38 @@
+{
+ "nota": "posterior a la regla T1b, descriptivo",
+ "s5_sin_redondear": {
+  "base": 0.837890625,
+  "dm": 0.6884765625,
+  "caida": 0.1494140625
+ },
+ "filas_con_alguna_diferencia_en_23_condiciones": 754,
+ "filas_distintas_por_condicion": {
+  "base": 107,
+  "placebo": 576,
+  "dm": 567,
+  "azar_00": 562,
+  "azar_01": 570,
+  "azar_02": 586,
+  "azar_03": 569,
+  "azar_04": 582,
+  "azar_05": 572,
+  "azar_06": 574,
+  "azar_07": 582,
+  "azar_08": 571,
+  "azar_09": 576,
+  "azar_10": 576,
+  "azar_11": 590,
+  "azar_12": 579,
+  "azar_13": 561,
+  "azar_14": 582,
+  "azar_15": 560,
+  "azar_16": 566,
+  "azar_17": 561,
+  "azar_18": 592,
+  "azar_19": 554
+ },
+ "filas_distintas_en_las_23_a_la_vez": 0,
+ "filas_distintas_en_base": 107,
+ "de_esas_tambien_distintas_en_dm": 75,
+ "pares_con_alguna_fila_distinta": 377
+}

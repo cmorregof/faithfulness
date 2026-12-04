@@ -1,0 +1,16 @@
+{
+  "modelo": "qwen3_4b",
+  "L1": 37,
+  "D": 2560,
+  "n_filas": 754,
+  "n_pares": 377,
+  "n_origenes": 256,
+  "condiciones": 1203,
+  "azar_20_primeras_identicas_a_s5": true,
+  "particiones_con_etiquetas_barajadas_b0_identicas": true,
+  "fraccion_pares_intercambiados_media": 0.5009,
+  "coseno_abs_barajada_vs_dm": {
+    "mediana": 0.2854,
+    "p99": 0.7909
+  }
+}

@@ -1,0 +1,45 @@
+{
+ "regla_sha256": "0bc7cef13695930e25e28d9a83a1b8c5b4fea96948d65d18bce0d723ccfcf0a1",
+ "p99_azar_t1": 0.130869,
+ "p99_barajadas_t1": 0.035215,
+ "a_lote4_como_s5": {
+  "base": 0.8379,
+  "dm": 0.6885,
+  "caida": [
+   0.1494,
+   0.1104,
+   0.1875
+  ],
+  "criterio_nuevo_con_esta_caida": true,
+  "dm_auroc_guardada": 0.6885,
+  "dif_auroc_dm_con_guardada": 0.0,
+  "pyes_dif_abs_mediana_con_guardada": 0.0,
+  "pyes_dif_abs_max_con_guardada": 0.0,
+  "reproduce": true
+ },
+ "b_lote32_como_t1": {
+  "base": 0.8398,
+  "dm": 0.666,
+  "caida": [
+   0.1738,
+   0.1309,
+   0.2139
+  ],
+  "criterio_nuevo_con_esta_caida": true,
+  "dm_auroc_guardada": 0.666,
+  "dif_auroc_dm_con_guardada": 0.0,
+  "pyes_dif_abs_mediana_con_guardada": 0.0,
+  "pyes_dif_abs_max_con_guardada": 0.0,
+  "reproduce": true
+ },
+ "c_de_a_una": {
+  "base": 0.8389,
+  "dm": 0.6719,
+  "caida": [
+   0.167,
+   0.1289,
+   0.2041
+  ],
+  "criterio_nuevo_con_esta_caida": true
+ }
+}

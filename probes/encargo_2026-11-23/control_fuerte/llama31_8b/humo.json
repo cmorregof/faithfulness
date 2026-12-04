@@ -1,0 +1,28 @@
+{
+  "modelo": "llama31_8b",
+  "filas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "tokens_prompt": 179,
+  "coordenada_viva_vs_guardada_en_h": {
+    "mediana": 0.0097,
+    "max": 0.0758
+  },
+  "base_vs_pyes_guardado_max_abs": 0.01493,
+  "segundos_por_condicion_segun_lote": {
+    "4": 0.348,
+    "8": 0.3615,
+    "16": 0.3501,
+    "32": 0.3484
+  },
+  "lote_elegido": 4,
+  "horas_estimadas_754_filas": 22.1,
+  "pasa": true
+}
