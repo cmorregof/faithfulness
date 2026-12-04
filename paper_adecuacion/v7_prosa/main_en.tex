@@ -260,7 +260,12 @@ the one written with AI assistants and the one written by hand, agree. In all 18
 lie within 0.005 of each other, and the largest difference is 0.003. A difference of that size shows in one place
 only. In Qwen3-8B under readout~(i), an exploratory model, it moves the lower end of the interval from −0.004 to
 0.002. Level~C also has another implementation, written by a separate coding agent with no access to the first and
-starting from the same extracted activations. It reproduces the main result of that level.
+starting from the same extracted activations. It reproduces the main result of that level. Level~B also has another
+implementation, written by a separate coding agent from the text of the Method and the same extracted activations,
+with no access to the reference code or to the published figures. It reaches the same eight decisions, under both
+readouts in the four models. At the second readout it reproduces the AUROCs of both probes and the gap of
+Table~\ref{tab:b} in the four models. At the last token, four of the twelve figures differ by more than 0.005, in
+OLMo-2 and Gemma-3, and the largest difference is 0.010.
 
 % ------------------------------------------------------------------ 4
 \section{Level A: CriticLeanBench and a preregistered replication}\label{sec:a}

@@ -270,7 +270,12 @@ la escrita con asistentes de IA y la escrita a mano, coinciden. En las 18 compar
 quedan a menos de 0.005 una de otra, y la mayor diferencia es de 0.003. Una diferencia de ese tamaño solo se nota en
 un lugar. En Qwen3-8B con la lectura~(i), un modelo exploratorio, mueve el extremo inferior del intervalo de −0.004 a
 0.002. El Nivel~C tiene además otra implementación, escrita por otro agente de programación, sin acceso a la primera
-y a partir de las mismas activaciones extraídas. Reproduce el resultado principal de ese nivel.
+y a partir de las mismas activaciones extraídas. Reproduce el resultado principal de ese nivel. El Nivel~B tiene
+también otra implementación, escrita por otro agente de programación a partir del texto del Método y de las mismas
+activaciones extraídas, sin acceso al código de referencia ni a las cifras publicadas. Llega a las mismas ocho
+decisiones, en las dos lecturas de los cuatro modelos. En la segunda lectura reproduce las AUROC de las dos sondas y
+la brecha de la Tabla~\ref{tab:b} en los cuatro modelos. En el último token, cuatro de las doce cifras se apartan más
+de 0.005, en OLMo-2 y en Gemma-3, y la mayor diferencia es de 0.010.
 
 % ------------------------------------------------------------------ 4
 \section{Nivel A: CriticLeanBench y una réplica prerregistrada}\label{sec:a}
