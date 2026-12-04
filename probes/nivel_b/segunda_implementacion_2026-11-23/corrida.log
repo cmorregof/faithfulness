@@ -1,0 +1,228 @@
+Filas 754, pares 377, orígenes 256, archivos 189
+[08:53:55] olmo2_7b (i) lean_only semilla 0: 597 s, capas [16, 10, 23, 16, 10]
+[08:53:57] olmo2_7b (i) lean_only semilla 1: 599 s, capas [17, 30, 9, 21, 10]
+[08:54:10] olmo2_7b (i) full semilla 1: 613 s, capas [17, 17, 23, 30, 23]
+[08:54:12] olmo2_7b (i) full semilla 0: 615 s, capas [22, 30, 31, 26, 20]
+[08:59:57] olmo2_7b (i) lean_only semilla 2: 354 s, capas [19, 17, 26, 10, 27]
+[09:00:02] olmo2_7b (i) lean_only semilla 3: 343 s, capas [30, 11, 9, 16, 29]
+[09:00:03] olmo2_7b (i) full semilla 2: 360 s, capas [18, 31, 26, 24, 24]
+[09:00:09] olmo2_7b (i) full semilla 3: 350 s, capas [19, 26, 24, 17, 23]
+[09:02:21] olmo2_7b (i) lean_only semilla 4: 136 s, capas [6, 10, 26, 16, 17]
+[09:02:22] olmo2_7b (i) full semilla 4: 142 s, capas [17, 26, 24, 25, 26]
+[09:02:27] llama31_8b (i) lean_only semilla 0: 136 s, capas [17, 8, 8, 18, 22]
+[09:02:31] llama31_8b (i) full semilla 0: 146 s, capas [31, 16, 18, 18, 18]
+[09:05:38] llama31_8b (i) lean_only semilla 1: 195 s, capas [17, 22, 8, 21, 12]
+[09:05:47] llama31_8b (i) lean_only semilla 2: 195 s, capas [16, 8, 26, 6, 5]
+[09:05:49] llama31_8b (i) full semilla 1: 206 s, capas [32, 18, 19, 28, 18]
+[09:05:55] llama31_8b (i) full semilla 2: 206 s, capas [17, 18, 19, 31, 31]
+[09:07:59] llama31_8b (i) lean_only semilla 3: 130 s, capas [24, 8, 8, 17, 22]
+[09:08:01] llama31_8b (i) full semilla 3: 141 s, capas [22, 32, 31, 31, 31]
+[09:08:06] llama31_8b (i) lean_only semilla 4: 128 s, capas [10, 8, 19, 17, 6]
+[09:08:11] llama31_8b (i) full semilla 4: 139 s, capas [19, 26, 18, 31, 20]
+[09:10:16] qwen3_4b (i) lean_only semilla 0: 133 s, capas [22, 22, 24, 21, 36]
+[09:10:24] qwen3_4b (i) full semilla 0: 143 s, capas [36, 23, 36, 24, 23]
+[09:10:25] qwen3_4b (i) lean_only semilla 1: 132 s, capas [22, 22, 15, 22, 35]
+[09:10:30] qwen3_4b (i) full semilla 1: 142 s, capas [24, 36, 24, 24, 24]
+[09:12:33] qwen3_4b (i) lean_only semilla 2: 127 s, capas [17, 26, 22, 23, 36]
+[09:12:35] qwen3_4b (i) full semilla 2: 137 s, capas [24, 24, 24, 24, 23]
+[09:12:39] qwen3_4b (i) lean_only semilla 3: 127 s, capas [23, 36, 19, 26, 17]
+[09:12:44] qwen3_4b (i) full semilla 3: 138 s, capas [23, 24, 24, 24, 36]
+[09:14:52] gemma3_4b (i) full semilla 0: 131 s, capas [18, 29, 31, 30, 29]
+[09:14:55] gemma3_4b (i) lean_only semilla 0: 128 s, capas [11, 10, 10, 13, 8]
+[09:14:56] qwen3_4b (i) lean_only semilla 4: 139 s, capas [24, 21, 22, 22, 19]
+[09:15:10] qwen3_4b (i) full semilla 4: 154 s, capas [24, 24, 23, 36, 27]
+[09:17:10] gemma3_4b (i) lean_only semilla 1: 133 s, capas [10, 11, 10, 26, 11]
+[09:17:11] gemma3_4b (i) full semilla 1: 136 s, capas [34, 11, 30, 29, 28]
+[09:17:14] gemma3_4b (i) full semilla 2: 135 s, capas [31, 30, 31, 31, 31]
+[09:17:21] gemma3_4b (i) lean_only semilla 2: 127 s, capas [11, 10, 33, 11, 9]
+[09:19:28] gemma3_4b (i) lean_only semilla 3: 135 s, capas [11, 33, 11, 33, 1]
+[09:19:29] gemma3_4b (i) full semilla 3: 137 s, capas [31, 30, 32, 34, 31]
+[09:19:32] olmo2_7b (ii) full semilla 0: 2 s, capas [21, 21, 21, 21, 21]
+[09:19:32] gemma3_4b (i) full semilla 4: 136 s, capas [18, 27, 32, 31, 31]
+[09:19:33] olmo2_7b (ii) lean_only semilla 0: 2 s, capas [21, 21, 21, 21, 21]
+[09:19:35] olmo2_7b (ii) full semilla 1: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:35] gemma3_4b (i) lean_only semilla 4: 132 s, capas [11, 13, 33, 30, 11]
+[09:19:35] olmo2_7b (ii) lean_only semilla 1: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:36] olmo2_7b (ii) full semilla 2: 2 s, capas [21, 21, 21, 21, 21]
+[09:19:38] olmo2_7b (ii) lean_only semilla 2: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:38] olmo2_7b (ii) lean_only semilla 3: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:38] olmo2_7b (ii) full semilla 3: 2 s, capas [21, 21, 21, 21, 21]
+[09:19:39] olmo2_7b (ii) full semilla 4: 2 s, capas [21, 21, 21, 21, 21]
+[09:19:41] olmo2_7b (ii) lean_only semilla 4: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:42] llama31_8b (ii) full semilla 0: 2 s, capas [21, 21, 21, 21, 21]
+[09:19:42] llama31_8b (ii) lean_only semilla 0: 2 s, capas [21, 21, 21, 21, 21]
+[09:19:42] llama31_8b (ii) full semilla 1: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:44] llama31_8b (ii) lean_only semilla 1: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:45] llama31_8b (ii) lean_only semilla 2: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:45] llama31_8b (ii) full semilla 2: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:45] llama31_8b (ii) full semilla 3: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:47] llama31_8b (ii) lean_only semilla 3: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:48] llama31_8b (ii) lean_only semilla 4: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:48] llama31_8b (ii) full semilla 4: 1 s, capas [21, 21, 21, 21, 21]
+[09:19:48] qwen3_4b (ii) full semilla 0: 2 s, capas [24, 24, 24, 24, 24]
+[09:19:50] qwen3_4b (ii) lean_only semilla 0: 1 s, capas [24, 24, 24, 24, 24]
+[09:19:51] qwen3_4b (ii) lean_only semilla 1: 1 s, capas [24, 24, 24, 24, 24]
+[09:19:51] qwen3_4b (ii) full semilla 1: 1 s, capas [24, 24, 24, 24, 24]
+[09:19:51] qwen3_4b (ii) full semilla 2: 1 s, capas [24, 24, 24, 24, 24]
+[09:19:53] qwen3_4b (ii) lean_only semilla 2: 1 s, capas [24, 24, 24, 24, 24]
+[09:19:53] qwen3_4b (ii) lean_only semilla 3: 1 s, capas [24, 24, 24, 24, 24]
+[09:19:53] qwen3_4b (ii) full semilla 3: 1 s, capas [24, 24, 24, 24, 24]
+[09:19:54] qwen3_4b (ii) full semilla 4: 1 s, capas [24, 24, 24, 24, 24]
+[09:19:55] qwen3_4b (ii) lean_only semilla 4: 1 s, capas [24, 24, 24, 24, 24]
+[09:19:56] gemma3_4b (ii) full semilla 0: 2 s, capas [22, 22, 22, 22, 22]
+[09:19:57] gemma3_4b (ii) lean_only semilla 0: 2 s, capas [22, 22, 22, 22, 22]
+[09:19:57] gemma3_4b (ii) full semilla 1: 1 s, capas [22, 22, 22, 22, 22]
+[09:19:58] gemma3_4b (ii) lean_only semilla 1: 1 s, capas [22, 22, 22, 22, 22]
+[09:19:59] gemma3_4b (ii) full semilla 2: 1 s, capas [22, 22, 22, 22, 22]
+[09:19:59] gemma3_4b (ii) lean_only semilla 2: 1 s, capas [22, 22, 22, 22, 22]
+[09:20:00] gemma3_4b (ii) full semilla 3: 1 s, capas [22, 22, 22, 22, 22]
+[09:20:01] gemma3_4b (ii) lean_only semilla 3: 1 s, capas [22, 22, 22, 22, 22]
+[09:20:02] gemma3_4b (ii) full semilla 4: 1 s, capas [22, 22, 22, 22, 22]
+[09:20:02] gemma3_4b (ii) lean_only semilla 4: 1 s, capas [22, 22, 22, 22, 22]
+{
+ "qwen3_4b": {
+  "lectura_i": {
+   "auroc_full": 0.8047,
+   "ic_full": [
+    0.7617,
+    0.8438
+   ],
+   "auroc_lean_only": 0.584,
+   "ic_lean_only": [
+    0.5312,
+    0.6387
+   ],
+   "delta": 0.2207,
+   "ic_delta": [
+    0.1484,
+    0.2833
+   ]
+  },
+  "lectura_ii": {
+   "auroc_full": 0.9258,
+   "ic_full": [
+    0.8984,
+    0.9531
+   ],
+   "auroc_lean_only": 0.7637,
+   "ic_lean_only": [
+    0.7188,
+    0.8105
+   ],
+   "delta": 0.1621,
+   "ic_delta": [
+    0.1133,
+    0.2129
+   ]
+  }
+ },
+ "olmo2_7b": {
+  "lectura_i": {
+   "auroc_full": 0.7578,
+   "ic_full": [
+    0.7109,
+    0.8027
+   ],
+   "auroc_lean_only": 0.6543,
+   "ic_lean_only": [
+    0.6035,
+    0.7031
+   ],
+   "delta": 0.1035,
+   "ic_delta": [
+    0.043,
+    0.1641
+   ]
+  },
+  "lectura_ii": {
+   "auroc_full": 0.873,
+   "ic_full": [
+    0.8359,
+    0.9062
+   ],
+   "auroc_lean_only": 0.7324,
+   "ic_lean_only": [
+    0.6875,
+    0.7773
+   ],
+   "delta": 0.1406,
+   "ic_delta": [
+    0.0957,
+    0.1875
+   ]
+  }
+ },
+ "llama31_8b": {
+  "lectura_i": {
+   "auroc_full": 0.7656,
+   "ic_full": [
+    0.7227,
+    0.8086
+   ],
+   "auroc_lean_only": 0.6816,
+   "ic_lean_only": [
+    0.6328,
+    0.7305
+   ],
+   "delta": 0.084,
+   "ic_delta": [
+    0.0234,
+    0.1445
+   ]
+  },
+  "lectura_ii": {
+   "auroc_full": 0.9062,
+   "ic_full": [
+    0.875,
+    0.9355
+   ],
+   "auroc_lean_only": 0.7617,
+   "ic_lean_only": [
+    0.7148,
+    0.8066
+   ],
+   "delta": 0.1445,
+   "ic_delta": [
+    0.0976,
+    0.1934
+   ]
+  }
+ },
+ "gemma3_4b": {
+  "lectura_i": {
+   "auroc_full": 0.6895,
+   "ic_full": [
+    0.6406,
+    0.7363
+   ],
+   "auroc_lean_only": 0.6406,
+   "ic_lean_only": [
+    0.5879,
+    0.6915
+   ],
+   "delta": 0.0488,
+   "ic_delta": [
+    -0.0176,
+    0.1133
+   ]
+  },
+  "lectura_ii": {
+   "auroc_full": 0.9023,
+   "ic_full": [
+    0.871,
+    0.9297
+   ],
+   "auroc_lean_only": 0.7539,
+   "ic_lean_only": [
+    0.709,
+    0.7988
+   ],
+   "delta": 0.1484,
+   "ic_delta": [
+    0.1035,
+    0.1914
+   ]
+  }
+ }
+}
+Total 2171.9 s

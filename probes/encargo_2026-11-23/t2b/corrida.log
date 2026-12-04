@@ -1,0 +1,280 @@
+Filas 754, pares 377, orígenes 256, archivos 189
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/Users/cmorregof/miniforge3/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/Users/cmorregof/Personal/Proyecto Godel/probes/encargo_2026-11-23/t2b/nivel_b_segunda_t2b.py", line 201, in trabajo
+    oof[ite] = puntuar(ajustar(X[itr, k], y[itr]), X[ite, k])
+                       ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/cmorregof/Personal/Proyecto Godel/probes/encargo_2026-11-23/t2b/nivel_b_segunda_t2b.py", line 153, in ajustar
+    m.fit(F, ytr)
+    ~~~~~^^^^^^^^
+  File "/Users/cmorregof/miniforge3/lib/python3.13/site-packages/sklearn/base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "/Users/cmorregof/miniforge3/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py", line 1459, in fit
+    X, y = validate_data(
+           ~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<5 lines>...
+        accept_large_sparse=solver not in ["liblinear", "sag", "saga"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/cmorregof/miniforge3/lib/python3.13/site-packages/sklearn/utils/validation.py", line 3055, in validate_data
+    X, y = check_X_y(X, y, **check_params)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/cmorregof/miniforge3/lib/python3.13/site-packages/sklearn/utils/validation.py", line 1327, in check_X_y
+    X = check_array(
+        X,
+    ...<12 lines>...
+        input_name="X",
+    )
+  File "/Users/cmorregof/miniforge3/lib/python3.13/site-packages/sklearn/utils/validation.py", line 1119, in check_array
+    raise ValueError(
+    ...<3 lines>...
+    )
+ValueError: Found array with 0 feature(s) (shape=(480, 0)) while a minimum of 1 is required by LogisticRegression.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/cmorregof/Personal/Proyecto Godel/probes/encargo_2026-11-23/t2b/nivel_b_segunda_t2b.py", line 330, in <module>
+    main()
+    ~~~~^^
+  File "/Users/cmorregof/Personal/Proyecto Godel/probes/encargo_2026-11-23/t2b/nivel_b_segunda_t2b.py", line 288, in main
+    tiempos = list(pool.imap_unordered(trabajo, trabajos))
+  File "/Users/cmorregof/miniforge3/lib/python3.13/multiprocessing/pool.py", line 873, in next
+    raise value
+ValueError: Found array with 0 feature(s) (shape=(480, 0)) while a minimum of 1 is required by LogisticRegression.
+Filas 754, pares 377, orígenes 256, archivos 189
+[15:15:40] olmo2_7b (i) lean_only semilla 0: 309 s, capas [16, 10, 23, 16, 10]
+[15:15:53] olmo2_7b (i) full semilla 0: 322 s, capas [22, 30, 31, 26, 20]
+[15:20:40] olmo2_7b (i) full semilla 1: 295 s, capas [17, 17, 23, 30, 23]
+[15:20:40] olmo2_7b (i) lean_only semilla 1: 282 s, capas [17, 30, 9, 21, 10]
+[15:25:19] olmo2_7b (i) lean_only semilla 2: 274 s, capas [19, 17, 26, 10, 27]
+[15:25:30] olmo2_7b (i) full semilla 2: 285 s, capas [18, 31, 26, 24, 24]
+[15:30:16] olmo2_7b (i) lean_only semilla 3: 282 s, capas [30, 11, 9, 16, 29]
+[15:30:18] olmo2_7b (i) full semilla 3: 294 s, capas [19, 26, 24, 17, 23]
+[15:35:15] olmo2_7b (i) lean_only semilla 4: 292 s, capas [6, 10, 26, 16, 17]
+[15:35:25] olmo2_7b (i) full semilla 4: 304 s, capas [17, 26, 24, 25, 26]
+[15:40:54] llama31_8b (i) lean_only semilla 0: 324 s, capas [17, 8, 8, 18, 22]
+[15:41:05] llama31_8b (i) full semilla 0: 345 s, capas [31, 16, 18, 18, 18]
+[15:46:45] llama31_8b (i) lean_only semilla 1: 334 s, capas [17, 22, 8, 21, 12]
+[15:46:56] llama31_8b (i) full semilla 1: 357 s, capas [32, 18, 19, 28, 18]
+[15:53:06] llama31_8b (i) lean_only semilla 2: 364 s, capas [16, 8, 26, 6, 5]
+[15:53:22] llama31_8b (i) full semilla 2: 392 s, capas [17, 18, 19, 31, 31]
+[16:00:56] llama31_8b (i) lean_only semilla 3: 444 s, capas [24, 8, 8, 17, 22]
+[16:01:07] llama31_8b (i) full semilla 3: 474 s, capas [22, 32, 31, 31, 31]
+[16:08:29] llama31_8b (i) lean_only semilla 4: 435 s, capas [10, 8, 19, 17, 6]
+[16:08:52] llama31_8b (i) full semilla 4: 469 s, capas [19, 26, 18, 31, 20]
+[16:16:33] qwen3_4b (i) lean_only semilla 0: 453 s, capas [22, 22, 24, 21, 36]
+[16:16:42] qwen3_4b (i) full semilla 0: 485 s, capas [36, 23, 36, 24, 23]
+[16:22:42] qwen3_4b (i) lean_only semilla 1: 353 s, capas [22, 22, 15, 22, 35]
+[16:22:59] qwen3_4b (i) full semilla 1: 378 s, capas [24, 36, 24, 24, 24]
+[16:27:57] qwen3_4b (i) lean_only semilla 2: 293 s, capas [17, 26, 22, 23, 36]
+[16:28:04] qwen3_4b (i) full semilla 2: 315 s, capas [24, 24, 24, 24, 23]
+[16:33:05] qwen3_4b (i) lean_only semilla 3: 296 s, capas [23, 36, 19, 26, 17]
+[16:33:20] qwen3_4b (i) full semilla 3: 318 s, capas [23, 24, 24, 24, 36]
+[16:38:05] qwen3_4b (i) lean_only semilla 4: 280 s, capas [24, 21, 22, 22, 19]
+[16:38:10] qwen3_4b (i) full semilla 4: 301 s, capas [24, 24, 23, 36, 27]
+[16:42:16] gemma3_4b (i) lean_only semilla 0: 242 s, capas [11, 10, 10, 13, 8]
+[16:42:17] gemma3_4b (i) full semilla 0: 248 s, capas [18, 29, 31, 30, 29]
+[16:46:30] gemma3_4b (i) lean_only semilla 1: 250 s, capas [10, 11, 10, 26, 11]
+[16:46:41] gemma3_4b (i) full semilla 1: 261 s, capas [34, 11, 30, 29, 28]
+[16:50:44] gemma3_4b (i) full semilla 2: 249 s, capas [31, 30, 31, 31, 31]
+[16:50:49] gemma3_4b (i) lean_only semilla 2: 244 s, capas [11, 10, 33, 11, 9]
+[16:54:56] gemma3_4b (i) lean_only semilla 3: 243 s, capas [11, 33, 11, 33, 1]
+[16:54:59] gemma3_4b (i) full semilla 3: 250 s, capas [31, 30, 32, 34, 31]
+[16:59:15] gemma3_4b (i) lean_only semilla 4: 252 s, capas [11, 13, 33, 30, 11]
+[16:59:19] gemma3_4b (i) full semilla 4: 258 s, capas [18, 27, 32, 31, 31]
+[17:04:19] olmo2_7b (ii) lean_only semilla 0: 296 s, capas [11, 14, 12, 20, 30]
+[17:04:30] olmo2_7b (ii) full semilla 0: 310 s, capas [20, 15, 15, 20, 16]
+[17:09:16] olmo2_7b (ii) lean_only semilla 1: 281 s, capas [14, 14, 16, 10, 16]
+[17:09:20] olmo2_7b (ii) full semilla 1: 295 s, capas [15, 17, 17, 32, 18]
+[17:14:11] olmo2_7b (ii) lean_only semilla 2: 288 s, capas [26, 27, 15, 14, 14]
+[17:14:25] olmo2_7b (ii) full semilla 2: 305 s, capas [15, 17, 17, 29, 16]
+[17:19:01] olmo2_7b (ii) lean_only semilla 3: 271 s, capas [12, 26, 24, 13, 14]
+[17:19:04] olmo2_7b (ii) full semilla 3: 287 s, capas [18, 21, 16, 17, 15]
+[17:23:11] olmo2_7b (ii) lean_only semilla 4: 243 s, capas [14, 28, 27, 16, 10]
+[17:23:21] olmo2_7b (ii) full semilla 4: 255 s, capas [15, 20, 15, 17, 18]
+[17:27:32] llama31_8b (ii) lean_only semilla 0: 247 s, capas [15, 16, 15, 16, 15]
+[17:27:37] llama31_8b (ii) full semilla 0: 262 s, capas [14, 15, 14, 13, 14]
+[17:31:39] llama31_8b (ii) lean_only semilla 1: 237 s, capas [16, 15, 19, 18, 15]
+[17:31:49] llama31_8b (ii) full semilla 1: 252 s, capas [15, 14, 15, 13, 17]
+[17:35:59] llama31_8b (ii) lean_only semilla 2: 246 s, capas [16, 15, 16, 15, 15]
+[17:36:05] llama31_8b (ii) full semilla 2: 262 s, capas [14, 15, 13, 13, 14]
+[17:40:15] llama31_8b (ii) lean_only semilla 3: 246 s, capas [16, 15, 16, 16, 16]
+[17:40:27] llama31_8b (ii) full semilla 3: 263 s, capas [13, 14, 13, 15, 14]
+[17:44:38] llama31_8b (ii) lean_only semilla 4: 247 s, capas [16, 15, 14, 14, 15]
+[17:44:40] llama31_8b (ii) full semilla 4: 261 s, capas [14, 13, 13, 14, 14]
+[17:48:32] qwen3_4b (ii) lean_only semilla 0: 228 s, capas [22, 20, 22, 22, 19]
+[17:48:46] qwen3_4b (ii) full semilla 0: 244 s, capas [22, 22, 22, 22, 22]
+[17:52:38] qwen3_4b (ii) lean_only semilla 1: 228 s, capas [21, 23, 20, 22, 22]
+[17:52:42] qwen3_4b (ii) full semilla 1: 246 s, capas [20, 22, 22, 22, 22]
+[17:56:34] qwen3_4b (ii) lean_only semilla 2: 229 s, capas [20, 22, 19, 15, 22]
+[17:56:46] qwen3_4b (ii) full semilla 2: 244 s, capas [22, 22, 20, 22, 22]
+[18:00:33] qwen3_4b (ii) lean_only semilla 3: 223 s, capas [17, 22, 22, 22, 30]
+[18:00:41] qwen3_4b (ii) full semilla 3: 243 s, capas [22, 22, 22, 22, 22]
+[18:04:33] qwen3_4b (ii) lean_only semilla 4: 228 s, capas [21, 17, 22, 19, 17]
+[18:04:44] qwen3_4b (ii) full semilla 4: 246 s, capas [22, 22, 22, 22, 22]
+[18:08:18] gemma3_4b (ii) full semilla 0: 221 s, capas [31, 15, 16, 15, 15]
+[18:08:20] gemma3_4b (ii) lean_only semilla 0: 212 s, capas [27, 20, 11, 13, 14]
+[18:11:55] gemma3_4b (ii) lean_only semilla 1: 211 s, capas [13, 10, 24, 21, 21]
+[18:12:03] gemma3_4b (ii) full semilla 1: 221 s, capas [15, 29, 15, 15, 30]
+[18:15:37] gemma3_4b (ii) lean_only semilla 2: 210 s, capas [13, 21, 14, 13, 21]
+[18:15:40] gemma3_4b (ii) full semilla 2: 221 s, capas [15, 16, 16, 15, 14]
+[18:19:20] gemma3_4b (ii) lean_only semilla 3: 217 s, capas [13, 21, 21, 29, 15]
+[18:19:29] gemma3_4b (ii) full semilla 3: 228 s, capas [15, 15, 15, 15, 15]
+[18:23:06] gemma3_4b (ii) lean_only semilla 4: 213 s, capas [20, 13, 13, 10, 15]
+[18:23:10] gemma3_4b (ii) full semilla 4: 226 s, capas [16, 15, 15, 15, 16]
+{
+ "qwen3_4b": {
+  "lectura_i": {
+   "auroc_full": 0.8047,
+   "ic_full": [
+    0.7617,
+    0.8438
+   ],
+   "auroc_lean_only": 0.584,
+   "ic_lean_only": [
+    0.5312,
+    0.6387
+   ],
+   "delta": 0.2207,
+   "ic_delta": [
+    0.1484,
+    0.2833
+   ]
+  },
+  "lectura_ii": {
+   "auroc_full": 0.9453,
+   "ic_full": [
+    0.9199,
+    0.9688
+   ],
+   "auroc_lean_only": 0.7734,
+   "ic_lean_only": [
+    0.7266,
+    0.8184
+   ],
+   "delta": 0.1719,
+   "ic_delta": [
+    0.1289,
+    0.2168
+   ]
+  }
+ },
+ "olmo2_7b": {
+  "lectura_i": {
+   "auroc_full": 0.7578,
+   "ic_full": [
+    0.7109,
+    0.8027
+   ],
+   "auroc_lean_only": 0.6543,
+   "ic_lean_only": [
+    0.6035,
+    0.7031
+   ],
+   "delta": 0.1035,
+   "ic_delta": [
+    0.043,
+    0.1641
+   ]
+  },
+  "lectura_ii": {
+   "auroc_full": 0.8594,
+   "ic_full": [
+    0.8203,
+    0.8945
+   ],
+   "auroc_lean_only": 0.7734,
+   "ic_lean_only": [
+    0.7285,
+    0.8164
+   ],
+   "delta": 0.0859,
+   "ic_delta": [
+    0.043,
+    0.1289
+   ]
+  }
+ },
+ "llama31_8b": {
+  "lectura_i": {
+   "auroc_full": 0.7656,
+   "ic_full": [
+    0.7227,
+    0.8086
+   ],
+   "auroc_lean_only": 0.6816,
+   "ic_lean_only": [
+    0.6328,
+    0.7305
+   ],
+   "delta": 0.084,
+   "ic_delta": [
+    0.0234,
+    0.1445
+   ]
+  },
+  "lectura_ii": {
+   "auroc_full": 0.9023,
+   "ic_full": [
+    0.8691,
+    0.9316
+   ],
+   "auroc_lean_only": 0.7695,
+   "ic_lean_only": [
+    0.7227,
+    0.8125
+   ],
+   "delta": 0.1328,
+   "ic_delta": [
+    0.0878,
+    0.1797
+   ]
+  }
+ },
+ "gemma3_4b": {
+  "lectura_i": {
+   "auroc_full": 0.6895,
+   "ic_full": [
+    0.6406,
+    0.7363
+   ],
+   "auroc_lean_only": 0.6406,
+   "ic_lean_only": [
+    0.5879,
+    0.6915
+   ],
+   "delta": 0.0488,
+   "ic_delta": [
+    -0.0176,
+    0.1133
+   ]
+  },
+  "lectura_ii": {
+   "auroc_full": 0.8984,
+   "ic_full": [
+    0.8672,
+    0.9258
+   ],
+   "auroc_lean_only": 0.7773,
+   "ic_lean_only": [
+    0.7344,
+    0.8223
+   ],
+   "delta": 0.1211,
+   "ic_delta": [
+    0.0781,
+    0.166
+   ]
+  }
+ }
+}
+Total 11563.4 s
