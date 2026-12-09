@@ -731,8 +731,11 @@ en ningún modelo, así que el control que decide es el de las direcciones al az
 
 La caída que entra en esta comparación se recalculó en la misma corrida que sus controles, y no siempre coincide con
 la de la Tabla~\ref{tab:bintervencion}. En Qwen3-4B es de +0.174 frente a +0.149, y la diferencia viene del tamaño y
-la composición del lote en que se agrupan las condiciones en la GPU. Las dos cifras quedan por encima del percentil
-99 de las direcciones al azar, que es 0.131. En OLMo-2 y Gemma-3 la diferencia tiene un tamaño parecido y no la
+la composición del lote en que se agrupan las condiciones en la GPU. Por eso corrimos también la base y la dirección
+de a una, sin otras condiciones en el lote. La caída sale +0.167 \ic{0.129}{0.204}, y es la que tomamos como
+referencia, porque no depende de qué otras condiciones compartan el lote. Las tres cifras quedan por encima del
+percentil 99 de las direcciones al azar, que es 0.131. Las direcciones de control, en cambio, solo se corrieron en
+lote: de a 4 en la Tabla~\ref{tab:bintervencion} y de a 32 en la Tabla~\ref{tab:controlfuerte}. En OLMo-2 y Gemma-3 la diferencia tiene un tamaño parecido y no la
 diagnosticamos, y en Llama-3.1 la caída coincide. En ningún modelo cambia la decisión. El control usa los mismos pares
 y las mismas activaciones, así que no es una réplica en datos nuevos, y la corrida de Qwen3-4B sigue siendo post hoc.
 
@@ -761,7 +764,7 @@ aditivos.
 
 \begin{table}[h]
 \centering
-\caption{Intervención del Nivel B, 377 pares. AUROC pareada de P(Yes) sin intervenir y tras desplazar la media sobre los tokens de Lean hacia la clase contraria en la distancia completa entre las medias de clase, a lo largo de la dirección de diferencia de medias en cada capa menos la última. «Al azar» es el mismo desplazamiento a lo largo de 20 direcciones al azar (media; máximo de la caída). El criterio pide un intervalo por encima de cero en la columna «caída menos media al azar» y ninguna dirección al azar con una caída igual o mayor. Las dos últimas columnas dan la AUROC con desplazamientos dos y cuatro veces mayores. Qwen3-4B es post hoc; los otros tres modelos se corrieron con una regla fijada de antemano. La base se recalculó en la corrida de la intervención y difiere del P(Yes) guardado de la Tabla~\ref{tab:controlesnivel} (0.839, 0.726, 0.729, 0.560) en hasta 0.030, en Gemma-3.}
+\caption{Intervención del Nivel B, 377 pares. AUROC pareada de P(Yes) sin intervenir y tras desplazar la media sobre los tokens de Lean hacia la clase contraria en la distancia completa entre las medias de clase, a lo largo de la dirección de diferencia de medias en cada capa menos la última. «Al azar» es el mismo desplazamiento a lo largo de 20 direcciones al azar (media; máximo de la caída). El criterio pide un intervalo por encima de cero en la columna «caída menos media al azar» y ninguna dirección al azar con una caída igual o mayor. Las dos últimas columnas dan la AUROC con desplazamientos dos y cuatro veces mayores. Qwen3-4B es post hoc; los otros tres modelos se corrieron con una regla fijada de antemano. La base se recalculó en la corrida de la intervención y difiere del P(Yes) guardado de la Tabla~\ref{tab:controlesnivel} (0.839, 0.726, 0.729, 0.560) en hasta 0.030, en Gemma-3. En Qwen3-4B la caída depende del lote en que se agrupan las condiciones en la GPU. Esta tabla usa lote de 4, y de a una la caída es +0.167 [+0.129, +0.204] (Tabla~\ref{tab:controlfuerte} y texto).}
 \label{tab:bintervencion}
 \vspace{2pt}
 {\footnotesize\setlength{\tabcolsep}{3pt}

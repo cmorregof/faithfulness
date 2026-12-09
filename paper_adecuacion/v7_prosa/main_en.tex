@@ -708,8 +708,11 @@ direction reaches the drop in any model, so the control that decides is the rand
 
 The drop used in this comparison was recomputed in the same run as its controls, and it does not always match the one
 in Table~\ref{tab:bintervencion}. In Qwen3-4B it is +0.174 against +0.149, and the difference comes from the size
-and composition of the batch in which the conditions are grouped on the GPU. Both figures lie above the 99th
-percentile of the random directions, which is 0.131. In OLMo-2 and Gemma-3 the difference is of similar size and we
+and composition of the batch in which the conditions are grouped on the GPU. We therefore also ran the baseline and
+the direction one at a time, with no other condition in the batch. The drop is +0.167 \ic{0.129}{0.204}, and we take
+it as the reference, because it does not depend on which other conditions share the batch. All three figures lie
+above the 99th percentile of the random directions, which is 0.131. The control directions, by contrast, were only
+run in batches: of 4 in Table~\ref{tab:bintervencion} and of 32 in Table~\ref{tab:controlfuerte}. In OLMo-2 and Gemma-3 the difference is of similar size and we
 did not diagnose it, and in Llama-3.1 the drop matches. In no model does the decision change. The control uses the
 same pairs and the same activations, so it is not a replication on new data, and the Qwen3-4B run remains post hoc.
 
@@ -737,7 +740,7 @@ logistic-probe directions in most of their conditions, in two LLaMA-2 models and
 
 \begin{table}[h]
 \centering
-\caption{Level B intervention, 377 pairs. Paired AUROC of P(Yes) with no intervention and after shifting the mean over Lean tokens toward the opposite class by the full distance between class means, along the difference-of-means direction at every layer but the last. ``Random'' is the same shift along 20 random directions (mean; maximum of the drop). The criterion asks for an interval above zero in the column ``drop minus random mean'' and for no random direction with an equal or larger drop. The last two columns give the AUROC after shifts two and four times larger. Qwen3-4B is post hoc; the other three models were run under a rule fixed in advance. The base was recomputed in the intervention run and differs from the stored P(Yes) of Table~\ref{tab:controlesnivel} (0.839, 0.726, 0.729, 0.560) by up to 0.030, in Gemma-3.}
+\caption{Level B intervention, 377 pairs. Paired AUROC of P(Yes) with no intervention and after shifting the mean over Lean tokens toward the opposite class by the full distance between class means, along the difference-of-means direction at every layer but the last. ``Random'' is the same shift along 20 random directions (mean; maximum of the drop). The criterion asks for an interval above zero in the column ``drop minus random mean'' and for no random direction with an equal or larger drop. The last two columns give the AUROC after shifts two and four times larger. Qwen3-4B is post hoc; the other three models were run under a rule fixed in advance. The base was recomputed in the intervention run and differs from the stored P(Yes) of Table~\ref{tab:controlesnivel} (0.839, 0.726, 0.729, 0.560) by up to 0.030, in Gemma-3. In Qwen3-4B the drop depends on the batch in which the conditions are grouped on the GPU. This table uses batches of 4, and one at a time the drop is +0.167 [+0.129, +0.204] (Table~\ref{tab:controlfuerte} and text).}
 \label{tab:bintervencion}
 \vspace{2pt}
 {\footnotesize\setlength{\tabcolsep}{3pt}
